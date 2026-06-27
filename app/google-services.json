@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176542244923",
+    "project_id": "reeflysoo",
+    "storage_bucket": "reeflysoo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176542244923:android:a427c95132bed3a0897c1e",
+        "android_client_info": {
+          "package_name": "com.example.reefly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7Ho7aesfWiTiLRR0P2zisvU8C9H9hllA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
